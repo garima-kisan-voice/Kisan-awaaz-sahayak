@@ -1,4 +1,4 @@
-# Kisan Awaaz Sahayak (किसान आवाज़ सहायक)
+g# Kisan Awaaz Sahayak (किसान आवाज़ सहायक)
 
 **"बोलो और सुनो"** पर आधारित एक आवाज़-प्रधान कृषि सहायक, जिसे इस तरह बनाया गया है कि कम पढ़े-लिखे या दूसरों पर निर्भर किसानों को बार-बार किसी से पढ़वाना न पड़े।
 
@@ -11,3 +11,5 @@
 ## Docker से कैसे चलाएँ
 ```bash
 docker compose up --build
+## लाइव वॉइस प्रोटोटाइप
+[https://garima-kisan-voice.github.io/Kisan-awaaz-sahayak/](https://garima-kisan-voice.github.io/Kisan-awaaz-sahayak/)
