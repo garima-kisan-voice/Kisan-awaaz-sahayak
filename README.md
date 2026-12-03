@@ -7,9 +7,14 @@ g# Kisan Awaaz Sahayak (किसान आवाज़ सहायक)
 * **१-मिनट वॉइस ट्रायल:** ऐप का उपयोग शुरू करने का तरीका सीधे आवाज़ में समझाया जाता है।
 * **खेती के अन्य सहायक मॉड्यूल:** घर बैठे बीज व उर्वरक, फसल कीट व बीमारी, सिंचाई व जल बचत, तथा भाड़े पर साधन व छुट्टा जानवर से जुड़ी जानकारी।
 * **बिना किसी Secret Key के चलने योग्य:** मुख्य ऐप बिना किसी बाहरी API key के सीधे शुरू होता है।
-
 ## Docker से कैसे चलाएँ
+
 ```bash
 docker compose up --build
+```
+```
+
 ## लाइव वॉइस प्रोटोटाइप
-[https://garima-kisan-voice.github.io/Kisan-awaaz-sahayak/](https://garima-kisan-voice.github.io/Kisan-awaaz-sahayak/)
+
+https://garima-kisan-voice.github.io/Kisan-awaaz-sahayak/
+
