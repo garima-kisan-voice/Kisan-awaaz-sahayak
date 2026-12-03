@@ -1,1 +1,9 @@
-
+services:
+  kisan-awaaz-sahayak:
+    build: .
+    container_name: kisan-awaaz-prototype
+    stdin_open: true
+    tty: true
+    volumes:
+      - .:/app
+      
